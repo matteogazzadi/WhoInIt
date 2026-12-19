@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(9 60% 38%)"/><stop offset="1" stop-color="hsl(79 60% 18%)"/></linearGradient></defs>
+<rect width="342" height="400" fill="url(#g)"/><circle cx="171" cy="150" r="62" fill="#ffffff22"/><path d="M61 400c0-86 49-132 110-132s110 46 110 132z" fill="#ffffff22"/>
+<text x="171" y="330" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" opacity=".85">DATI DI ESEMPIO · diff 3</text>
+<text x="171" y="358" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#fff">Chernobyl</text>
+<text x="171" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff" opacity=".7">#103</text></svg>
